@@ -1,6 +1,29 @@
-@include media-breakpoint-down(md) {
-  ds-themed-configuration-search-page + .container {
-    width: 100%;
-    max-width: none;
-  }
+.dare-services {
+  margin: 2rem 0 3rem;
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+  border: 1px solid #e2e8f0;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #fff 62%, #f5f8f4 100%);
+  color: #10233f;
 }
+.dare-services__heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
+.dare-services__eyebrow { margin: 0 0 .5rem; color: #a87916; font-size: .7rem; font-weight: 800; letter-spacing: .12em; }
+.dare-services__heading h2 { margin: 0; color: #10233f; font-size: clamp(1.45rem, 3vw, 2.15rem); font-weight: 800; }
+.dare-services__intro { max-width: 42rem; margin: .5rem 0 0; color: #526174; }
+.dare-services__mark { display: grid; width: 3.5rem; height: 3.5rem; flex: 0 0 3.5rem; place-items: center; border: 2px solid #c99a32; border-radius: 50%; color: #10233f; font-size: .85rem; font-weight: 900; }
+.dare-services__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.dare-service { display: flex; min-height: 16rem; flex-direction: column; align-items: flex-start; padding: 1.25rem; border: 1px solid #e2e8f0; border-radius: .9rem; background: #fff; color: #10233f; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+a.dare-service:hover, a.dare-service:focus-visible { transform: translateY(-3px); border-color: #c99a32; box-shadow: 0 12px 28px rgb(16 35 63 / 10%); color: #10233f; text-decoration: none; }
+.dare-service__icon { display: grid; width: 2.6rem; height: 2.6rem; margin-bottom: 1.1rem; place-items: center; border-radius: .75rem; background: #edf2f8; color: #17385e; font-size: 1.35rem; font-weight: 800; }
+.dare-service strong { margin-bottom: .55rem; font-size: 1.12rem; font-weight: 800; }
+.dare-service > span:not(.dare-service__icon):not(.dare-service__eyebrow):not(.dare-service__action):not(.dare-service__status) { color: #5b6878; font-size: .9rem; line-height: 1.55; }
+.dare-service__action, .dare-service__status { margin-top: auto; padding-top: 1.25rem; color: #9a6b0d; font-size: .82rem; font-weight: 800; }
+.dare-service__status { color: #536273; }
+.dare-service--schools .dare-service__icon { background: #eaf5ed; color: #237346; }
+.dare-service--bernice .dare-service__icon { background: #f4eefb; color: #7041a5; }
+.dare-service--kolibri .dare-service__icon { background: #eaf4f3; color: #246d69; }
+.dare-services__note { margin: 1rem 0 0; color: #647184; font-size: .78rem; }
+@media (max-width: 991.98px) { .dare-services__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 575.98px) { .dare-services__heading { align-items: flex-start; } .dare-services__mark { width: 2.8rem; height: 2.8rem; flex-basis: 2.8rem; } .dare-services__grid { grid-template-columns: 1fr; } .dare-service { min-height: 13rem; } }
+@media (prefers-reduced-motion: reduce) { .dare-service { transition: none; } a.dare-service:hover { transform: none; } }
+@include media-breakpoint-down(md) { ds-themed-configuration-search-page + .container { width: 100%; max-width: none; } }
