@@ -21,6 +21,53 @@
   <ds-search-form [inPlaceSearch]="false"
     [searchPlaceholder]="'home.search-form.placeholder' | translate">
   </ds-search-form>
+
+  <section class="dare-services" aria-labelledby="dare-services-title">
+    <div class="dare-services__heading">
+      <div>
+        <p class="dare-services__eyebrow">THE DARE ECOSYSTEM</p>
+        <h2 id="dare-services-title">One library. More ways to learn.</h2>
+        <p class="dare-services__intro">Explore DARE learning, research and AI services from one trusted starting point.</p>
+      </div>
+      <span class="dare-services__mark" aria-hidden="true">DARE</span>
+    </div>
+
+    <div class="dare-services__grid">
+      <a class="dare-service dare-service--library" routerLink="/home">
+        <span class="dare-service__icon" aria-hidden="true">▤</span>
+        <span class="dare-service__eyebrow">DISCOVER & READ</span>
+        <strong>Digital Library</strong>
+        <span>Search books, theses, research papers and institutional collections in the central repository.</span>
+        <span class="dare-service__action">Explore repository <span aria-hidden="true">→</span></span>
+      </a>
+
+      <a class="dare-service dare-service--schools" href="https://schools.dare.co.zw/" target="_blank" rel="noopener noreferrer">
+        <span class="dare-service__icon" aria-hidden="true">▣</span>
+        <span class="dare-service__eyebrow">SCHOOLS & CURRICULUM</span>
+        <strong>DARE Schools</strong>
+        <span>Curriculum-oriented resources and a learning library for Zimbabwean learners and teachers.</span>
+        <span class="dare-service__action">Open Schools <span aria-hidden="true">↗</span></span>
+      </a>
+
+      <a class="dare-service dare-service--bernice" href="https://bernice.dare.co.zw/" target="_blank" rel="noopener noreferrer">
+        <span class="dare-service__icon" aria-hidden="true">✦</span>
+        <span class="dare-service__eyebrow">AI LEARNING COMPANION</span>
+        <strong>Bernice AI Tutor</strong>
+        <span>Get guided study support and explanations from DARE's AI learning assistant.</span>
+        <span class="dare-service__action">Meet Bernice <span aria-hidden="true">↗</span></span>
+      </a>
+
+      <article class="dare-service dare-service--kolibri" aria-label="DARE Offline Learning integration planned">
+        <span class="dare-service__icon" aria-hidden="true">◉</span>
+        <span class="dare-service__eyebrow">OFFLINE-FIRST LEARNING</span>
+        <strong>DARE Offline Learning</strong>
+        <span>Kolibri-powered access to learning resources for low-connectivity schools and communities.</span>
+        <span class="dare-service__status">Integration in progress</span>
+      </article>
+    </div>
+    <p class="dare-services__note">Your DARE account and repository access remain governed by the relevant service. Sign in separately where a service requires it.</p>
+  </section>
+
   <ds-top-level-community-list></ds-top-level-community-list>
   @if (recentSubmissionspageSize>0) {
     <ds-recent-item-list></ds-recent-item-list>
